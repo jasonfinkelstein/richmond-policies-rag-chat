@@ -66,9 +66,15 @@ Add the following variables to `.env`:
 ```env
 OPENAI_API_KEY=sk-...
 SUPABASE_URI=postgresql://postgres:[PASSWORD]@[HOST]:[PORT]/postgres
+
+# Optional: LangSmith Tracing
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_API_KEY=lsv2_...
+LANGCHAIN_PROJECT=richmond-policy-rag
 ```
 
 *   **SUPABASE_URI**: Your Supabase connection string (pooler connection recommended). Ensure the `vector` extension is enabled in your Supabase database.
+*   **LangSmith**: (Optional) Add these variables to enable tracing and monitoring of your AI agent.
 
 ### 4. Frontend Setup
 
