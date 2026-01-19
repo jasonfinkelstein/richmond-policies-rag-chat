@@ -1,0 +1,14 @@
+supabase
+langchain-postgres
+psycopg2-binary
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+sentence-transformers
+langgraph
+psycopg
+psycopg_pool
+langgraph-checkpoint-postgres
+flask
+flask-cors
